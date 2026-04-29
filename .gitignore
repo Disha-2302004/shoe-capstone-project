@@ -1,0 +1,5 @@
+*.csv
+raw_shoe_data.csv
+shoe_dataset.csv
+__pycache__/
+.ipynb_checkpoints/
